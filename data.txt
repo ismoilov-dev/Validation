@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "full_name": "Ali Valiev",
+        "email": "fowaged895@mtupu.com",
+        "age": 21,
+        "phone": "912630977",
+        "experience_years": 2,
+        "expected_salary": "12000.00",
+        "github": "https://github.com/ismoilov-dev",
+        "portfolio": "https://oxunjonabdullayev.uz/",
+        "CV": "/media/resumes/ismat_resume.pdf"
+    },
+    {
+        "id": 2,
+        "full_name": "Ismat Ismoilov",
+        "email": "ismat@gmail.com",
+        "age": 21,
+        "phone": "+998912630977",
+        "experience_years": 2,
+        "expected_salary": "12000.00",
+        "github": "https://github.com/ismoilovf-dev",
+        "portfolio": "https://oxunjonabdullayev.uz/",
+        "CV": "/media/resumes/ismat_resume.pdf"
+    }
+]
