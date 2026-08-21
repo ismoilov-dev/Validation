@@ -9,6 +9,7 @@ class Applicant(models.Model):
     expected_salary = models.DecimalField(max_digits=10, decimal_places=2)
     github = models.URLField()
     portfolio = models.URLField()
+    usmon = models.CharField(max_length=100, null=True, blank=True)
     CV = models.FileField(upload_to='resumes')
 
     def __str__(self):

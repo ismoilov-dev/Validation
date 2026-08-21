@@ -4,5 +4,5 @@ from .models import Applicant
 
 @admin.register(Applicant)
 class ApplicationAdmin(admin.ModelAdmin):
-    list_display = ['full_name', 'age']
+    list_display = ['full_name', 'age', 'usmon']
 # Register your models here.

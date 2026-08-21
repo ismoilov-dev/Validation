@@ -4,7 +4,7 @@ from .models import Applicant
 class ApplicantSerializers(serializers.ModelSerializer):
     class Meta:
         model = Applicant
-        fields = ['id', 'full_name', 'email', 'age', 'phone', 'experience_years', 'expected_salary', 'github', 'portfolio', 'CV']
+        fields = ['id', 'full_name', 'email', 'age', 'phone', 'experience_years', 'expected_salary', 'github', 'portfolio', 'usmon', 'CV']
     
     def validate_full_name(self, value):
         if any(char.isdigit() for char in value):
